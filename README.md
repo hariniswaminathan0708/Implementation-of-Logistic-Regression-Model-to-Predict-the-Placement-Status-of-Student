@@ -23,6 +23,7 @@ Developed by: Harini S
 RegisterNumber:  212225060081
 */
 ```
+```
 import pandas as pd
 df=pd.read_csv("Placement_Data.csv")
 df.head()
@@ -73,6 +74,7 @@ from sklearn import metrics
 
 cm_display=metrics.ConfusionMatrixDisplay(confusion_matrix=confusion,display_labels=[True,False])
 cm_display.plot()
+```
 
 
 ## Output:
